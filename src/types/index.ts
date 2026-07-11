@@ -267,6 +267,13 @@ export interface AboutSettings {
   resumeUrl: string;
   stats: AboutStat[];
   highlights: string[];
+  professionalSummary?: string;
+  whoIAm?: string;
+  philosophy?: string;
+  coreValues?: string[];
+  currentFocus?: string[];
+  email?: string;
+  location?: string;
   lifestyleText: string;
   dailyLifeActivities: string[];
   lifestyleImages: AboutLifestyleImage[];
